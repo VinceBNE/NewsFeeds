@@ -1,13 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RSS Feed AI Report</title>
-    <link rel="stylesheet" href="src/styles/styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RSS AI SPA</title>
+  <link rel="stylesheet" href="src/styles.css">
 </head>
 <body>
-    <div id="app"></div>
-    <script src="src/main.js" type="module"></script>
+  <main class="container">
+    <h1>RSS Reader</h1>
+    <div id="controls" class="controls">
+      <input id="feedUrl" type="url" placeholder="Enter RSS feed URL" />
+      <div class="buttons">
+        <button id="generateBtn">Generate</button>
+        <button id="aiReportBtn" disabled>AI Report</button>
+      </div>
+    </div>
+    <section id="feedOutput" class="feed-output"></section>
+  </main>
+
+  <script type="module" src="src/main.js"></script>
 </body>
 </html>
